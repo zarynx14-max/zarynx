@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Monitor, Cpu, CreditCard } from 'lucide-react'
+import { Monitor, Sword, CreditCard } from 'lucide-react'
 import {
   ArticleBreadcrumb,
   ArticleHero,
@@ -39,10 +39,10 @@ const SIDEBAR_TOOLS = [
     iconColor: 'var(--mint)',
   },
   {
-    name: 'FPS Estimator',
-    description: 'Estimate in-game FPS',
-    slug: 'fps-estimator',
-    icon: <Cpu size={14} strokeWidth={1.7} />,
+    name: 'Elden Ring Build Optimizer',
+    description: 'Plan stats, level and weapon needs',
+    slug: 'elden-ring-build-optimizer',
+    icon: <Sword size={14} strokeWidth={1.7} />,
     iconBg: 'rgba(0,229,160,0.1)',
     iconColor: 'var(--mint)',
   },

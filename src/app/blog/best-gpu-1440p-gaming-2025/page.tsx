@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Monitor, Activity, CreditCard } from 'lucide-react'
+import { Monitor, CreditCard } from 'lucide-react'
 import {
   ArticleBreadcrumb,
   ArticleHero,
@@ -48,14 +48,6 @@ const SIDEBAR_TOOLS = [
     description: 'Check CPU / GPU balance',
     slug: 'pc-bottleneck-calculator',
     icon: <Monitor size={14} strokeWidth={1.7} />,
-    iconBg: 'rgba(0,229,160,0.1)',
-    iconColor: 'var(--mint)',
-  },
-  {
-    name: 'FPS Estimator',
-    description: 'Estimate in-game FPS',
-    slug: 'fps-estimator',
-    icon: <Activity size={14} strokeWidth={1.7} />,
     iconBg: 'rgba(0,229,160,0.1)',
     iconColor: 'var(--mint)',
   },
