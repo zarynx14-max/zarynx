@@ -8,7 +8,7 @@ const tierLists = [
     color:   'var(--mint)',
     latest:  true,
     pips:    ['mint','mint','blue','blue','gray','gray'],
-    href:    '/tier-lists/marvel-rivals-season-2',
+    href:    '/tier-lists/marvel-rivals-strategists-season-2',
   },
   {
     game:    'CS2',
@@ -26,7 +26,7 @@ const tierLists = [
     color:   'var(--orange)',
     latest:  false,
     pips:    ['mint','orange','blue','blue','gray','gray'],
-    href:    '/tier-lists/valorant-agents-patch-9',
+    href:    '/tier-lists/valorant-agent-tier-list-patch-10',
   },
 ]
 

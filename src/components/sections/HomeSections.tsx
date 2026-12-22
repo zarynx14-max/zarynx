@@ -33,7 +33,7 @@ import Link from 'next/link'
 
 const articles = [
   {
-    slug:     'best-gpu-1440p-2025',
+    slug:     'best-gpu-1440p-gaming-2025',
     cat:      'PC Building',
     catColor: 'var(--mint)',
     catBg:    'rgba(0,229,160,0.2)',
@@ -44,7 +44,7 @@ const articles = [
     featured: true,
   },
   {
-    slug:     'perfect-mouse-sensitivity',
+    slug:     'valorant-sensitivity-guide',
     cat:      'Valorant',
     catColor: 'var(--blue)',
     catBg:    'rgba(80,140,255,0.2)',
@@ -55,7 +55,7 @@ const articles = [
     featured: false,
   },
   {
-    slug:     'is-game-pass-worth-it-2025',
+    slug:     'game-pass-worth-it-2025',
     cat:      'Game Pass',
     catColor: 'var(--orange)',
     catBg:    'rgba(255,120,64,0.2)',

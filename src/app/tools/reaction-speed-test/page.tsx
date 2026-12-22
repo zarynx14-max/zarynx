@@ -602,7 +602,7 @@ export default function ReactionTesterPage() {
       <ToolRelated tools={[
         { name: 'PC Bottleneck Calculator', description: 'Find out if your CPU or GPU is holding back your gaming performance', slug: 'pc-bottleneck-calculator', icon: Monitor,   iconBg: 'rgba(255,120,64,0.1)', iconColor: 'var(--orange)' },
         { name: 'Sensitivity Converter',    description: 'Convert your mouse sensitivity across CS2, Valorant, Apex and more',   slug: 'sensitivity-converter',    icon: Crosshair, iconBg: 'rgba(0,229,160,0.1)',  iconColor: 'var(--mint)'   },
-        { name: 'FPS Benchmark Tool',       description: 'Estimate your expected FPS across popular games and settings',          slug: 'fps-benchmark',            icon: Activity,  iconBg: 'rgba(80,140,255,0.1)', iconColor: 'var(--blue)'   },
+        { name: 'FPS Estimator',            description: 'Estimate your expected FPS across popular games and settings',          slug: 'fps-estimator',            icon: Activity,  iconBg: 'rgba(80,140,255,0.1)', iconColor: 'var(--blue)'   },
       ]} />
     </>
   )
