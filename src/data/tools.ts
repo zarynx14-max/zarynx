@@ -84,7 +84,7 @@ export const tools: Tool[] = [
     category: 'calculator',
     badge: 'Save money',
     badgeType: 'blue',
-    updatedAt: 'May 2025',
+    updatedAt: 'Dec 2026',
     tier: 1,
     iconColor: '#508CFF',
     iconBg: 'rgba(80,140,255,0.1)',
